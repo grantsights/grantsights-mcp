@@ -9,8 +9,8 @@ private foundations most likely to fund a nonprofit from their IRS 990-PF filing
 - **Registry name:** `com.grantsights/grantsights` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
 - **Sign-in:** none. No account, API key or sign-in is needed.
 
-This repository holds the server's public description and setup notes. The server runs at grantsights.com; there is
-no code to install.
+This repository holds the server's public description, setup notes and plugin files. The server runs at
+grantsights.com; there is no code to install.
 
 ## Tools
 
@@ -35,7 +35,21 @@ had a wrong fact). Its account tools (`my_account`, `my_matches`, `my_tracker`, 
 `save_to_tracker`, `update_tracker`, `add_task`) work only for people who sign in with a GrantSights grant finder
 account, and read or change only that account's saved list.
 
-## Set up
+## Install as a plugin
+
+This repository is also a plugin: the server plus a `grant-research` skill that tells the assistant which tool to
+use and how to answer (official sources first, what each date means, no award odds).
+
+**Claude Code:**
+
+```sh
+/plugin marketplace add grantsights/grantsights-mcp
+/plugin install grantsights@grantsights
+```
+
+**Perplexity:** open Plugins, choose Import plugin from GitHub and paste `https://github.com/grantsights/grantsights-mcp`.
+
+## Set up the server only
 
 **VS Code (GitHub Copilot):** add to `.vscode/mcp.json`:
 

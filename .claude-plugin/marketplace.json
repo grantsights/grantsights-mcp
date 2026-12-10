@@ -1,0 +1,12 @@
+{
+  "name": "grantsights",
+  "owner": { "name": "GrantSights", "url": "https://grantsights.com" },
+  "metadata": { "description": "The GrantSights plugin: US grant and foundation research for AI assistants" },
+  "plugins": [
+    {
+      "name": "grantsights",
+      "source": "./",
+      "description": "Find US grants and private foundations, with deadlines and official sources"
+    }
+  ]
+}

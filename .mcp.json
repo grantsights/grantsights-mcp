@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grantsights": {
+      "type": "http",
+      "url": "https://mcp.grantsights.com/mcp"
+    }
+  }
+}

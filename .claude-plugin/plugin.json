@@ -1,0 +1,10 @@
+{
+  "name": "grantsights",
+  "description": "Find US grants and private foundations for nonprofits, local governments, schools, researchers and small businesses, with deadlines, eligibility evidence and official sources. Adds the GrantSights remote MCP server and a grant research skill. No account or API key needed.",
+  "version": "0.7.1",
+  "author": { "name": "GrantSights", "url": "https://grantsights.com" },
+  "homepage": "https://grantsights.com/connectors",
+  "repository": "https://github.com/grantsights/grantsights-mcp",
+  "license": "MIT",
+  "keywords": ["grants", "foundations", "nonprofits", "funding", "990-pf", "mcp"]
+}
